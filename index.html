@@ -6,7 +6,7 @@
 <title>WAN'ER — Music for the moment</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css">\n<link rel="stylesheet" href="theme.css">
 </head>
 <body>
 <div class="app">
@@ -64,7 +64,7 @@
  <footer>WAN'ER MUSIC <span>MADE FOR THE TANGZU WAN'ER SG 2 · NOT AFFILIATED WITH TANGZU OR APPLE</span></footer>
 </main>
 </div>
-<div class="player-bar">
+<nav class="mobile-nav" aria-label="Mobile navigation">\n <button class="selected" data-view="home"><span>⌂</span>Home</button>\n <button data-view="browse"><span>⌕</span>Browse</button>\n <button data-view="library"><span>▤</span>Library</button>\n <button data-filter="favorites"><span>♥</span>Liked</button>\n</nav>\n<div class="player-bar">
  <div class="player-track"><button class="mini-art" id="mini-art" aria-label="Open now playing">W.</button><div class="player-meta"><b id="player-title">Choose something to play</b><small id="player-artist">Your listening session starts here</small></div><button class="heart" id="player-heart" aria-label="Add to favourites">♡</button></div>
  <div class="player-center"><div class="player-controls"><button id="shuffle" title="Shuffle">⤨</button><button id="previous" title="Previous">◀</button><button class="main-play" id="play" title="Play">▶</button><button id="next" title="Next">▶</button><button id="repeat" title="Repeat">↻</button></div><div class="timeline"><span id="current-time">0:00</span><input type="range" id="seek" min="0" max="1000" value="0"><span id="total-time">0:00</span></div></div>
  <div class="player-extra"><button id="queue-toggle" title="Queue">☷</button><button id="volume-icon" title="Volume">◖</button><input id="volume" type="range" min="0" max="1" step=".01" value=".8"><button id="expand-player" title="Now playing">⤢</button></div>
